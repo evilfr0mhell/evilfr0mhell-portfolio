@@ -5,7 +5,8 @@
 ![Разделы «Обо мне» и «Работы» в настольной версии](docs/desktop.jpg)
 
 ## Запуск
-
+https://evilfr0mhell.github.io/evilfr0mhell-portfolio/
+или
 Установите Node.js 22.12 или более новую версию ветки 22 либо Node.js 24. Распакуйте архив и откройте терминал в папке с `package.json`.
 
 ```sh
