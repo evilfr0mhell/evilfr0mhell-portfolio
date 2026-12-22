@@ -1,0 +1,13 @@
+:root {
+  color-scheme: dark;
+  --paper: #fff;
+  --ink: #050505;
+  --water: #1d1d1d;
+  --depth: #151515;
+  --focus: #fa3838;
+  --font-body: Arial, sans-serif;
+  --font-display: Georgia, serif;
+  --gallery-gap: 2.5cqw;
+  --control-size: 44px;
+  --section-gap: 4.7cqw;
+}
